@@ -1,0 +1,974 @@
+[
+  {
+    "file": "kartu_keluarga__clean.jpg",
+    "type": "kartu_keluarga",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 750,
+    "read": {
+      "detected": "kartu_keluarga",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 5,
+        "ktp_el": 0,
+        "buku_nikah": 1,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 0.8333333333333334,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "KARTU KELUARGA\nNo. 3273000000000002\n\nNama Kepala Keluarga : Budi Contoh\nAlamat : Jl. Melati No. 12 RT 005 RW 003\n\nNama NIK Jenis Status Hubungan\nLengkap Kelamin"
+  },
+  {
+    "file": "kartu_keluarga__phone.jpg",
+    "type": "kartu_keluarga",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 541,
+    "read": {
+      "detected": "kartu_keluarga",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 5,
+        "ktp_el": 0,
+        "buku_nikah": 1,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 0.8333333333333334,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "KARTU KELUARGA\nNo. 3273000000000002\n\nNama Kepala Keluarga : Budi Contoh\nAlamat : Jl. Melati No. 12 RT 005 RW 003\n\nNo Nama NIK Jenis Status Hubungan\nLengkap Kela"
+  },
+  {
+    "file": "kartu_keluarga__hard.jpg",
+    "type": "kartu_keluarga",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 601,
+    "read": {
+      "detected": "other",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 2,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 0.3333333333333333,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "KARTU KELUA RGA\n\nNo 3273000000000002\n\nNama Kepala Keluarga Budi Contoh\n\nJ1. Melati No\n\n12 RT 005 Rw 003\n\nAlamat\nStatus H\n\nNama\n0 NIK\nDalam Keluarga\n\nLengkap\nBud"
+  },
+  {
+    "file": "ktp_el__clean.jpg",
+    "type": "ktp_el",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 625,
+    "read": {
+      "detected": "ktp_el",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 10,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "PROVINSI JAWA BARAT\n\nKOTA BANDUNG\nNIK : 3273000000000001\nNama : BUDI CONTOH\nTempat/Tgl Lahir : BANDUNG, 01-01-1995\nJenis Kelamin : LAKI-LAKI Gol. Darah : O\nAlam"
+  },
+  {
+    "file": "ktp_el__phone.jpg",
+    "type": "ktp_el",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 501,
+    "read": {
+      "detected": "ktp_el",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 10,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "PROVINSI JAWA BARAT\n\nKOTA BANDUNG\nNIK : 3273000000000001\nNama : BUDI CONTOH\nTempat/Tgl Lahir : BANDUNG, 01-01-1995\nJenis Kelamin : LAKI-LAKI Gol. Darah : O\nAlam"
+  },
+  {
+    "file": "ktp_el__hard.jpg",
+    "type": "ktp_el",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 517,
+    "read": {
+      "detected": "ktp_el",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 9,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "PROVINSI JAWA BAR AT\n\nKOTA B ANDUNG\n\nNIK 3273000000000001\n\nNama : BUDI CONTOH\n\nTempat/Tgl Lahir : B ANDUNG. 01-01-1995\n\nJenis Kelamin LAKI-LAKI Gol. Darah : O\n\n"
+  },
+  {
+    "file": "buku_nikah__clean.jpg",
+    "type": "buku_nikah",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 514,
+    "read": {
+      "detected": "buku_nikah",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 1,
+        "buku_nikah": 6,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-14",
+      "validUntil": null
+    },
+    "textHead": "KUTIPAN AKTA NIKAH\nKANTOR URUSAN AGAMA KECAMATAN CONTOH BARU\nNomor: 0123/001/111/2026\nSuami : Budi Contoh\nIstri : Siti Contoh\nTelah dicatat pernikahannya pada h"
+  },
+  {
+    "file": "buku_nikah__phone.jpg",
+    "type": "buku_nikah",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 447,
+    "read": {
+      "detected": "buku_nikah",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 1,
+        "buku_nikah": 6,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-14",
+      "validUntil": null
+    },
+    "textHead": "KUTIPAN AKTA NIKAH\nKANTOR URUSAN AGAMA KECAMATAN CONTOH BARU\nNomor: 0123/001/111/2026\n\nSuami : Budi Contoh\nIstri : Siti Contoh\nTelah dicatat pernikahannya pada "
+  },
+  {
+    "file": "buku_nikah__hard.jpg",
+    "type": "buku_nikah",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 433,
+    "read": {
+      "detected": "buku_nikah",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 1,
+        "buku_nikah": 6,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "KUTIPAN AKTA NIKAH\nKANTOR URUSAN AGAMA KECAM KTAN CONTOH BARL\n\nNomor 0125001 11/2026\n\nSuami : Budi ( ontoh\n\nIstri : Siti Contoh\nTelah dicatat pernikahannya pada"
+  },
+  {
+    "file": "akta_kelahiran__clean.jpg",
+    "type": "akta_kelahiran",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 519,
+    "read": {
+      "detected": "akta_kelahiran",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 8,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-10",
+      "validUntil": null
+    },
+    "textHead": "KUTIPAN AKTA KELAHIRAN\nDINAS KEPENDUDUKAN DAN PENCATATAN SIPIL\nRegister Nomor: 3273-LU-12032026-0001\nNama Anak : Ayu Contoh\nLahir di Bandung pada tanggal 10 Mar"
+  },
+  {
+    "file": "akta_kelahiran__phone.jpg",
+    "type": "akta_kelahiran",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 513,
+    "read": {
+      "detected": "akta_kelahiran",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 8,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-10",
+      "validUntil": null
+    },
+    "textHead": "KUTIPAN AKTA KELAHIRAN\nDINAS KEPENDUDUKAN DAN PENCATATAN SIPIL\nRegister Nomor: 3273-LU-12032026-0001\n\nNama Anak : Ayu Contoh\n\nLahir di Bandung pada tanggal 10 M"
+  },
+  {
+    "file": "akta_kelahiran__hard.jpg",
+    "type": "akta_kelahiran",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 792,
+    "read": {
+      "detected": "akta_kelahiran",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 8,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-10",
+      "validUntil": null
+    },
+    "textHead": "KUTIPAN AKTA KELAHIRAN\n\nKEPENDUDU KAN DAN PE NCATATAN SIPIL.\n\nDINAS\nLU-12032026 0001\n\nRegister Nomor 3273\n\nNama Anak : Ayu € ontoh\n\nLahir di Bandung pada tangga"
+  },
+  {
+    "file": "surat_keterangan_lahir__clean.jpg",
+    "type": "surat_keterangan_lahir",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 654,
+    "read": {
+      "detected": "surat_keterangan_lahir",
+      "scores": {
+        "surat_pengantar_rt_rw": 1,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 5,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 0.8333333333333334,
+      "issued": "2026-03-10",
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN LAHIR\nBIDAN PRAKTIK MANDIRI CONTOH\n\nYang bertanda tangan di bawah ini, bidan, menerangkan bahwa telah\n\nlahir seorang bayi perempuan pada tangga"
+  },
+  {
+    "file": "surat_keterangan_lahir__phone.jpg",
+    "type": "surat_keterangan_lahir",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 1038,
+    "read": {
+      "detected": "surat_keterangan_lahir",
+      "scores": {
+        "surat_pengantar_rt_rw": 1,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 5,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 0.8333333333333334,
+      "issued": "2026-03-10",
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN LAHIR\nBIDAN PRAKTIK MANDIRI CONTOH\nYang bertanda tangan di bawah ini, bidan, menerangkan bahwa telah\n\nlahir seorang bayi perempuan pada tanggal"
+  },
+  {
+    "file": "surat_keterangan_lahir__hard.jpg",
+    "type": "surat_keterangan_lahir",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 480,
+    "read": {
+      "detected": "other",
+      "scores": {
+        "surat_pengantar_rt_rw": 1,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 1,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 0.16666666666666666,
+      "issued": "2026-03-10",
+      "validUntil": null
+    },
+    "textHead": "ANGAN LAHIR\n\nSURAT KETER\nBIDAN PR AKTIK M ANDIRI € ONTOH\nclah\n\n1, bidan mencrangkan bahwa t\n1 10 Maret 2026 pukul\n\nbertanda tangan di bawah in\nbayi perempuan pa"
+  },
+  {
+    "file": "surat_keterangan_kematian__clean.jpg",
+    "type": "surat_keterangan_kematian",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 428,
+    "read": {
+      "detected": "surat_keterangan_kematian",
+      "scores": {
+        "surat_pengantar_rt_rw": 1,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 10,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-02-02",
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN KEMATIAN\nKELURAHAN CONTOH SARI\n\nMenerangkan bahwa Tuan Joko Contoh telah meninggal dunia pada\ntanggal 02 Februari 2026 di Bandung.\n\n"
+  },
+  {
+    "file": "surat_keterangan_kematian__phone.jpg",
+    "type": "surat_keterangan_kematian",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 904,
+    "read": {
+      "detected": "surat_keterangan_kematian",
+      "scores": {
+        "surat_pengantar_rt_rw": 1,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 6,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-02-02",
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN KEMATIAN\nKELURAHAN CONTOH SARI\nMenerangkan bahwa Tuan Joko Contoh telah menin:\ntanggal 02 Februari 2026 di Bandung.\n\nggal dunia pada\n\n"
+  },
+  {
+    "file": "surat_keterangan_kematian__hard.jpg",
+    "type": "surat_keterangan_kematian",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 373,
+    "read": {
+      "detected": "surat_keterangan_kematian",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 10,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN KEMATIAN\nKELURAHAN CONTOH SARI\n\nyatoh telah meninggal dunia pada\n\nangkan bahwa Tuan Joko Cc\n2026 di Bandung\n\nMener\ntanggal 02 F cbruan\n\n"
+  },
+  {
+    "file": "surat_pindah__clean.jpg",
+    "type": "surat_pindah",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 773,
+    "read": {
+      "detected": "surat_pindah",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 9,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN PINDAH\n\n(SKPWNI)\n\nDaerah Asal : Kota Bandung\nDaerah Tujuan : Kota Surabaya\nAlasan Pindah : Pekerjaan\nNomor KK : 3273000000000002\n\n"
+  },
+  {
+    "file": "surat_pindah__phone.jpg",
+    "type": "surat_pindah",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 302,
+    "read": {
+      "detected": "surat_pindah",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 9,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN PINDAH\n\n(SKPWNI)\n\nDaerah Asal : Kota Bandung\n\nDaerah Tujuan : Kota Surabaya\nAlasan Pindah : Pekerjaan\nNomor KK : 3273000000000002\n\n"
+  },
+  {
+    "file": "surat_pindah__hard.jpg",
+    "type": "surat_pindah",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 284,
+    "read": {
+      "detected": "surat_pindah",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 6,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": null,
+      "validUntil": null
+    },
+    "textHead": "SURAT KETERANGAN\n\n(SKPWNID)\n\nDaerah Asal : Kota Bandung\n\nDaerah Tujuan Kota Surab:\n\nAlasan Pindah Pekerjaan\n3273000000000002\n\naya\n\n1\n\nNomor KK\n\n"
+  },
+  {
+    "file": "surat_kehilangan_polisi__clean.jpg",
+    "type": "surat_kehilangan_polisi",
+    "cond": "clean",
+    "issued": null,
+    "old": false,
+    "ms": 488,
+    "read": {
+      "detected": "surat_kehilangan_polisi",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 6,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-04-06",
+      "validUntil": null
+    },
+    "textHead": "KEPOLISIAN NEGARA REPUBLIK\nINDONESIA\nSURAT TANDA TERIMA LAPORAN KEHILANGAN\n\nTelah melapor seseorang atas nama Budi Contoh bahwa telah\nkehilangan 1 (satu) lembar"
+  },
+  {
+    "file": "surat_kehilangan_polisi__phone.jpg",
+    "type": "surat_kehilangan_polisi",
+    "cond": "phone",
+    "issued": null,
+    "old": false,
+    "ms": 385,
+    "read": {
+      "detected": "surat_kehilangan_polisi",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 6,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-04-06",
+      "validUntil": null
+    },
+    "textHead": "KEPOLISIAN NEGARA REPUBLIK\nINDONESIA\nSURAT TANDA TERIMA LAPORAN KEHILANGAN\n\nTelah melapor Seseorang atas nama Budi Contoh bahwa telah\nkehilangan 1 (satu) lembar"
+  },
+  {
+    "file": "surat_kehilangan_polisi__hard.jpg",
+    "type": "surat_kehilangan_polisi",
+    "cond": "hard",
+    "issued": null,
+    "old": false,
+    "ms": 385,
+    "read": {
+      "detected": "surat_kehilangan_polisi",
+      "scores": {
+        "surat_pengantar_rt_rw": 0,
+        "kartu_keluarga": 0,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 6,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-04-06",
+      "validUntil": null
+    },
+    "textHead": "KEPOLISIAN NEGARA REPUBLIK\nINDONESIA\nRAT TANDA TERIMA LAPORAN KE BILANGAN\n\nudi Contoh bahwa telah\nanggal\n\nSL\nnama Bi\n\nTelah melapor sescorang atas\nP clektronik "
+  },
+  {
+    "file": "surat_pengantar_rt_rw__fresh_long__clean.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "clean",
+    "issued": "2026-10-24",
+    "old": false,
+    "ms": 850,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-10-24",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTO5S-RW03/10/2026\nYang bertanda tangan di bawah ini"
+  },
+  {
+    "file": "surat_pengantar_rt_rw__fresh_long__phone.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "phone",
+    "issued": "2026-10-24",
+    "old": false,
+    "ms": 768,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-10-24",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTOS-RW03/10/2026\nYang bertanda tangan di bawah ini "
+  },
+  {
+    "file": "surat_pengantar_rt_rw__fresh_long__hard.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "hard",
+    "issued": "2026-10-24",
+    "old": false,
+    "ms": 747,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 7,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-10-14",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 88 RUKL N WARGA 83\nKELURAHAN CONTOH SARI, KECAMAT AN CONTOH BARU\n\nSURAT PENGANTAR\n\nNomor: 012 RTOS-RWO3 10/2026\n\nYang bertanda tangan di bawah in"
+  },
+  {
+    "file": "surat_pengantar_rt_rw__fresh_num__clean.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "clean",
+    "issued": "2026-10-24",
+    "old": false,
+    "ms": 819,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-10-24",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTO5S-RW03/10/2026\nYang bertanda tangan di bawah ini"
+  },
+  {
+    "file": "surat_pengantar_rt_rw__fresh_num__phone.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "phone",
+    "issued": "2026-10-24",
+    "old": false,
+    "ms": 798,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-10-24",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTOS-RW03/10/2026\nYang bertanda tangan di bawah ini "
+  },
+  {
+    "file": "surat_pengantar_rt_rw__fresh_num__hard.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "hard",
+    "issued": "2026-10-24",
+    "old": false,
+    "ms": 934,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 7,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-10-24",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 88 RUKL N WARGA 83\nKELURAHAN CONTOH SARI, KECAMAT AN CONTOH BARU\n\nSURAT PENGANTAR\n\nNomor: 012 RTOS-RWO3 10/2026\n\nYang bertanda tangan di bawah in"
+  },
+  {
+    "file": "surat_pengantar_rt_rw__old_long__clean.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "clean",
+    "issued": "2026-03-28",
+    "old": true,
+    "ms": 916,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-28",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTO5-RW03/03/2026\nYang bertanda tangan di bawah ini "
+  },
+  {
+    "file": "surat_pengantar_rt_rw__old_long__phone.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "phone",
+    "issued": "2026-03-28",
+    "old": true,
+    "ms": 726,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-28",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTOS-RW03/03/2026\nYang bertanda tangan di bawah ini "
+  },
+  {
+    "file": "surat_pengantar_rt_rw__old_long__hard.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "hard",
+    "issued": "2026-03-28",
+    "old": true,
+    "ms": 733,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 7,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-28",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 88 RUKL N WARGA 83\nKELURAHAN CONTOH SARI, KECAMAT AN CONTOH BARU\n\nSURAT PENGANTAR\n\nNomor: 012 RTOS-RWO3 03/2026\n\nYang bertanda tangan di bawah in"
+  },
+  {
+    "file": "surat_pengantar_rt_rw__old_num__clean.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "clean",
+    "issued": "2026-03-28",
+    "old": true,
+    "ms": 866,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-28",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTO5-RW03/03/2026\nYang bertanda tangan di bawah ini "
+  },
+  {
+    "file": "surat_pengantar_rt_rw__old_num__phone.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "phone",
+    "issued": "2026-03-28",
+    "old": true,
+    "ms": 718,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 8,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-28",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 05 / RUKUN WARGA 03\nKELURAHAN CONTOH SARI, KECAMATAN CONTOH BARU\n\nSURAT PENGANTAR\nNomor: 012/RTOS-RW03/03/2026\nYang bertanda tangan di bawah ini "
+  },
+  {
+    "file": "surat_pengantar_rt_rw__old_num__hard.jpg",
+    "type": "surat_pengantar_rt_rw",
+    "cond": "hard",
+    "issued": "2026-03-28",
+    "old": true,
+    "ms": 738,
+    "read": {
+      "detected": "surat_pengantar_rt_rw",
+      "scores": {
+        "surat_pengantar_rt_rw": 7,
+        "kartu_keluarga": 3,
+        "ktp_el": 0,
+        "buku_nikah": 0,
+        "akta_kelahiran": 0,
+        "surat_keterangan_lahir": 0,
+        "surat_keterangan_kematian": 0,
+        "surat_pindah": 0,
+        "surat_kehilangan_polisi": 0,
+        "ijazah": 0
+      },
+      "confidence": 1,
+      "issued": "2026-03-28",
+      "validUntil": null
+    },
+    "textHead": "RUKUN TETANGGA 88 RUKL N WARGA 83\nKELURAHAN CONTOH SARI, KECAMAT AN CONTOH BARU\n\nSURAT PENGANTAR\n\nNomor: 012 RTOS-RWO3 03/2026\n\nYang bertanda tangan di bawah in"
+  }
+]

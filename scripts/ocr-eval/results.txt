@@ -1,0 +1,11 @@
+
+=== RESULTS (psm 3, today=2026-11-23) ===
+clean  type accuracy 100% (12/12) | correct outcome on own requirement 100% (12/12) | sent to manual 0% (0/12) | mean 684 ms
+phone  type accuracy 100% (12/12) | correct outcome on own requirement 100% (12/12) | sent to manual 0% (0/12) | mean 637 ms
+hard   type accuracy 83% (10/12) | correct outcome on own requirement 83% (10/12) | sent to manual 17% (2/12) | mean 585 ms
+all    type accuracy 94% (34/36) | correct outcome on own requirement 94% (34/36) | sent to manual 6% (2/36) | mean 635 ms
+RT letter clean  issue date read 100% (4/4) | fresh/outdated call 100% (4/4) | outdated letter passed as ready 0
+RT letter phone  issue date read 100% (4/4) | fresh/outdated call 100% (4/4) | outdated letter passed as ready 0
+RT letter hard   issue date read 75% (3/4) | fresh/outdated call 100% (4/4) | outdated letter passed as ready 0
+RT letter all    issue date read 92% (11/12) | fresh/outdated call 100% (12/12) | outdated letter passed as ready 0
+False pass (wrong document accepted as ready): 0% (0/324) over all wrong pairings

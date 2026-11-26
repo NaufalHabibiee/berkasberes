@@ -1,0 +1,257 @@
+{
+  "today": "2026-11-23",
+  "items": [
+    {
+      "file": "kartu_keluarga__clean.jpg",
+      "type": "kartu_keluarga",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "kartu_keluarga__phone.jpg",
+      "type": "kartu_keluarga",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "kartu_keluarga__hard.jpg",
+      "type": "kartu_keluarga",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "ktp_el__clean.jpg",
+      "type": "ktp_el",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "ktp_el__phone.jpg",
+      "type": "ktp_el",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "ktp_el__hard.jpg",
+      "type": "ktp_el",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "buku_nikah__clean.jpg",
+      "type": "buku_nikah",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "buku_nikah__phone.jpg",
+      "type": "buku_nikah",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "buku_nikah__hard.jpg",
+      "type": "buku_nikah",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "akta_kelahiran__clean.jpg",
+      "type": "akta_kelahiran",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "akta_kelahiran__phone.jpg",
+      "type": "akta_kelahiran",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "akta_kelahiran__hard.jpg",
+      "type": "akta_kelahiran",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_keterangan_lahir__clean.jpg",
+      "type": "surat_keterangan_lahir",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_keterangan_lahir__phone.jpg",
+      "type": "surat_keterangan_lahir",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_keterangan_lahir__hard.jpg",
+      "type": "surat_keterangan_lahir",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_keterangan_kematian__clean.jpg",
+      "type": "surat_keterangan_kematian",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_keterangan_kematian__phone.jpg",
+      "type": "surat_keterangan_kematian",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_keterangan_kematian__hard.jpg",
+      "type": "surat_keterangan_kematian",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_pindah__clean.jpg",
+      "type": "surat_pindah",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_pindah__phone.jpg",
+      "type": "surat_pindah",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_pindah__hard.jpg",
+      "type": "surat_pindah",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_kehilangan_polisi__clean.jpg",
+      "type": "surat_kehilangan_polisi",
+      "cond": "clean",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_kehilangan_polisi__phone.jpg",
+      "type": "surat_kehilangan_polisi",
+      "cond": "phone",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_kehilangan_polisi__hard.jpg",
+      "type": "surat_kehilangan_polisi",
+      "cond": "hard",
+      "issued": null,
+      "old": false
+    },
+    {
+      "file": "surat_pengantar_rt_rw__fresh_long__clean.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "clean",
+      "issued": "2026-10-24",
+      "old": false
+    },
+    {
+      "file": "surat_pengantar_rt_rw__fresh_long__phone.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "phone",
+      "issued": "2026-10-24",
+      "old": false
+    },
+    {
+      "file": "surat_pengantar_rt_rw__fresh_long__hard.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "hard",
+      "issued": "2026-10-24",
+      "old": false
+    },
+    {
+      "file": "surat_pengantar_rt_rw__fresh_num__clean.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "clean",
+      "issued": "2026-10-24",
+      "old": false
+    },
+    {
+      "file": "surat_pengantar_rt_rw__fresh_num__phone.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "phone",
+      "issued": "2026-10-24",
+      "old": false
+    },
+    {
+      "file": "surat_pengantar_rt_rw__fresh_num__hard.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "hard",
+      "issued": "2026-10-24",
+      "old": false
+    },
+    {
+      "file": "surat_pengantar_rt_rw__old_long__clean.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "clean",
+      "issued": "2026-03-28",
+      "old": true
+    },
+    {
+      "file": "surat_pengantar_rt_rw__old_long__phone.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "phone",
+      "issued": "2026-03-28",
+      "old": true
+    },
+    {
+      "file": "surat_pengantar_rt_rw__old_long__hard.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "hard",
+      "issued": "2026-03-28",
+      "old": true
+    },
+    {
+      "file": "surat_pengantar_rt_rw__old_num__clean.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "clean",
+      "issued": "2026-03-28",
+      "old": true
+    },
+    {
+      "file": "surat_pengantar_rt_rw__old_num__phone.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "phone",
+      "issued": "2026-03-28",
+      "old": true
+    },
+    {
+      "file": "surat_pengantar_rt_rw__old_num__hard.jpg",
+      "type": "surat_pengantar_rt_rw",
+      "cond": "hard",
+      "issued": "2026-03-28",
+      "old": true
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+@import "tailwindcss";
+
+/* BerkasBeres tokens (calm civic, orange accent from the references)
+   Paper  #F5F5F7  cool light grey canvas
+   Ink    #1C1F26  text;  Slate #3B4252 strong neutral buttons
+   Brand  #F2541B  orange: primary actions, active states, hero gradient
+   Peach  #FFE3D3  soft orange surfaces */
+@theme {
+  --color-paper: #f7f6f4;
+  --color-ink: #1c1f26;
+  --color-ink-soft: #595e6e;
+  --color-line: #ebe9e4;
+  --color-brand: #f2541b;
+  --color-brand-deep: #d43f0b;
+  --color-brand-soft: #fff1ea;
+  --color-slate: #3b4252;
+  --color-peach: #ffe3d3;
+  --color-ember: #a8330a;
+  --color-warn: #b45309;
+  --color-warn-soft: #fff5e8;
+  --color-bad: #c82323;
+  --color-bad-soft: #fdeded;
+  --color-ok: #15803d;
+  --color-ok-soft: #eaf6ee;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 10px 28px -14px rgba(16, 24, 40, 0.16);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01";
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Text fields never get the orange keyboard ring: typing stays calm. The
+   wrapping field container shows a neutral focus-within state instead. */
+input:focus-visible,
+textarea:focus-visible {
+  outline: none;
+}
+
+/* Dark editorial header (matches the welcome screens): warm espresso base,
+   one soft ember light from the top right, fine film grain. */
+.bb-hero {
+  background:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+    radial-gradient(110% 75% at 100% 0%, rgba(242, 84, 27, 0.5) 0%, rgba(242, 84, 27, 0) 62%),
+    radial-gradient(80% 55% at 0% 100%, rgba(150, 52, 16, 0.32) 0%, rgba(150, 52, 16, 0) 70%),
+    linear-gradient(165deg, #2c1409 0%, #1d0e08 55%, #150a06 100%);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The one loud moment: a rubber stamp landing on a checked document. */
+@keyframes stamp-thump {
+  0% { transform: scale(2.4) rotate(-22deg); opacity: 0; }
+  55% { transform: scale(0.92) rotate(-12deg); opacity: 1; }
+  75% { transform: scale(1.04) rotate(-13deg); }
+  100% { transform: scale(1) rotate(-12deg); opacity: 0.92; }
+}
+.stamp-thump {
+  animation: stamp-thump 520ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+.sheet-up {
+  animation: sheet-up 280ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.fade-in {
+  animation: fade-in 200ms ease-out both;
+}
+
+@keyframes scan-line {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(calc(var(--scan-h, 200px) - 3px)); }
+}
+.scan-line {
+  animation: scan-line 1.6s ease-in-out infinite;
+}
+
+/* Route change: opacity only, so fixed children (bottom nav) stay anchored. */
+.bb-page { animation: fade-in 180ms ease-out both; }
+
+/* One shimmer for every loading placeholder. */
+.bb-skeleton {
+  background-color: #eceef3;
+  background-image: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.75) 50%, transparent 70%);
+  background-size: 220% 100%;
+  background-repeat: no-repeat;
+  animation: bb-shimmer 1.3s ease-in-out infinite;
+}
+@keyframes bb-shimmer {
+  from { background-position: 160% 0; }
+  to { background-position: -60% 0; }
+}
+
+/* Ticket perforation */
+.perforation {
+  background-image: radial-gradient(circle at 8px 50%, var(--color-paper) 7px, transparent 7.5px);
+  background-size: 16px 16px;
+  background-repeat: repeat-x;
+  height: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  html, body { background: white; }
+}
+
+/* Map markers (Leaflet divIcons) */
+.bb-user-dot {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #2f6bff;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 6px rgba(47, 107, 255, 0.22), 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+.bb-pin {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--color-slate);
+  border: 3px solid #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: background-color 150ms;
+}
+.bb-pin span {
+  position: absolute;
+  inset: 8px;
+  border-radius: 9999px;
+  background: #fff;
+}
+.bb-pin-active {
+  background: var(--color-brand);
+}
+.leaflet-container {
+  font-family: var(--font-sans);
+}
+
+/* Intro & editorial welcome transitions */
+html.bb-seen .bb-splash { display: none; }
+.bb-fadeup { animation: bb-fadeup 480ms ease-out both; }
+@keyframes bb-fadeup { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.bb-step-in { animation: bb-fadeup 240ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+/* Vibrant brand-orange intro & choreographed inverted logo mark */
+.bb-intro-orange {
+  background:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .055 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+    radial-gradient(88% 58% at 50% 18%, rgba(255, 160, 108, 0.42) 0%, rgba(255, 160, 108, 0) 66%),
+    radial-gradient(90% 60% at 50% 96%, rgba(145, 32, 0, 0.5) 0%, rgba(145, 32, 0, 0) 70%),
+    linear-gradient(175deg, #f85f24 0%, #f2541b 46%, #d23c08 100%);
+}
+.bb-logo-tile {
+  animation: bb-logo-tile 660ms cubic-bezier(0.22, 1.18, 0.36, 1) both;
+}
+@keyframes bb-logo-tile {
+  0% { opacity: 0; transform: scale(0.72) translateY(20px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.bb-logo-sheet {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: bb-logo-sheet 480ms cubic-bezier(0.2, 0.9, 0.25, 1) 180ms both;
+}
+@keyframes bb-logo-sheet {
+  0% { opacity: 0; transform: translateY(4px) scale(0.9); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.bb-logo-fold {
+  stroke-dasharray: 14;
+  stroke-dashoffset: 14;
+  animation: bb-stroke-in 320ms ease-out 420ms forwards;
+}
+.bb-logo-check {
+  stroke-dasharray: 28;
+  stroke-dashoffset: 28;
+  animation: bb-stroke-in 520ms cubic-bezier(0.22, 1, 0.36, 1) 520ms forwards;
+}
+@keyframes bb-stroke-in {
+  to { stroke-dashoffset: 0; }
+}
+.bb-tile-glint {
+  animation: bb-tile-glint 900ms cubic-bezier(0.25, 0.8, 0.25, 1) 740ms both;
+}
+@keyframes bb-tile-glint {
+  0% { transform: translateX(-140%) skewX(-22deg); opacity: 0; }
+  35% { opacity: 0.7; }
+  100% { transform: translateX(220%) skewX(-22deg); opacity: 0; }
+}
+.bb-intro-ring {
+  animation: bb-intro-ring 860ms cubic-bezier(0.16, 1, 0.3, 1) 540ms both;
+}
+.bb-intro-ring-2 {
+  animation: bb-intro-ring 1020ms cubic-bezier(0.16, 1, 0.3, 1) 660ms both;
+}
+.bb-intro-ring-tap {
+  animation: bb-intro-ring 720ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.bb-intro-ring-tap-2 {
+  animation: bb-intro-ring 920ms cubic-bezier(0.16, 1, 0.3, 1) 110ms both;
+}
+@keyframes bb-intro-ring {
+  0% { transform: scale(0.84); opacity: 0.68; }
+  100% { transform: scale(1.76); opacity: 0; }
+}
+.bb-stamp-seal {
+  animation: bb-stamp-seal 940ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes bb-stamp-seal {
+  0% { opacity: 0; transform: scale(1.18) rotate(-22deg); }
+  22% { opacity: 0.92; transform: scale(1) rotate(-12deg); }
+  74% { opacity: 0.75; transform: scale(1) rotate(-10deg); }
+  100% { opacity: 0; transform: scale(0.97) rotate(-8deg); }
+}
+.bb-word-curtain {
+  animation: bb-word-curtain 600ms cubic-bezier(0.16, 1, 0.3, 1) 260ms both;
+}
+@keyframes bb-word-curtain {
+  from { opacity: 0; transform: translateY(105%); }
+  to { opacity: 1; transform: translateY(0%); }
+}
+.bb-rule-draw {
+  animation: bb-rule-draw 520ms cubic-bezier(0.2, 0.85, 0.25, 1) 420ms both;
+}
+@keyframes bb-rule-draw {
+  from { opacity: 0; transform: scaleX(0); }
+  to { opacity: 1; transform: scaleX(1); }
+}
+.bb-sub-rise {
+  animation: bb-sub-rise 560ms cubic-bezier(0.2, 0.85, 0.25, 1) 480ms both;
+}
+@keyframes bb-sub-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.bb-cta-arrow {
+  animation: bb-cta-nudge 2.4s ease-in-out infinite;
+}
+@keyframes bb-cta-nudge {
+  0%, 74%, 100% { transform: translateX(0); }
+  85% { transform: translateX(4px); }
+  93% { transform: translateX(1px); }
+}
+.bb-welcome-copy { animation: bb-welcome-copy 420ms cubic-bezier(0.2, 0.85, 0.25, 1) both; }
+@keyframes bb-welcome-copy {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.bb-exit { animation: bb-exit 340ms ease-in forwards; }
+@keyframes bb-exit { to { opacity: 0; } }
