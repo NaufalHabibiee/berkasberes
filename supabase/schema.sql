@@ -24,6 +24,27 @@ create table if not exists public.bookings (
 
 create index if not exists bookings_slot_idx on public.bookings (office_id, slot_start);
 
+-- Capacity is enforced in the database: two people booking the last place at
+-- the same moment cannot both get it. Keep 4 in step with SLOT_CAPACITY.
+create or replace function public.enforce_slot_capacity()
+returns trigger
+language plpgsql
+set search_path = ''
+as $$
+begin
+  perform pg_advisory_xact_lock(hashtext(new.office_id || '|' || extract(epoch from new.slot_start)::text));
+  if (select count(*) from public.bookings
+      where office_id = new.office_id and slot_start = new.slot_start) >= 4 then
+    raise exception 'slot_full';
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists bookings_capacity on public.bookings;
+create trigger bookings_capacity before insert on public.bookings
+  for each row execute function public.enforce_slot_capacity();
+
 -- Only the server (service role key) touches these tables.
 alter table public.offices enable row level security;
 alter table public.requirement_lists enable row level security;

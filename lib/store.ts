@@ -101,7 +101,7 @@ export async function createBooking(b: { code: string; service: string; office: 
       office_id: b.office,
       slot_start: b.slot,
     });
-    if (error) return { ok: false as const, reason: "db" };
+    if (error) return { ok: false as const, reason: error.message.includes("slot_full") ? "full" : "db" };
   } else {
     mem.set(b.code, b);
   }

@@ -13,16 +13,6 @@ const STRINGS = {
   pickSituation: { en: "What do you need today?", id: "Mau urus apa hari ini?" },
   docsCount: { en: "{n} documents", id: "{n} dokumen" },
   aboutMinutes: { en: "about {n} min", id: "sekitar {n} menit" },
-  howTitle: { en: "How it works", id: "Cara kerjanya" },
-  how1: { en: "Pick your situation and see the official checklist.", id: "Pilih keperluan dan lihat daftar persyaratan resmi." },
-  how2: { en: "Photograph each document. Your phone checks blur and cut-off edges.", id: "Foto setiap dokumen. HP-mu mengecek foto buram dan terpotong." },
-  how3: { en: "An AI reader checks the document type, expiry date and stamp.", id: "Pembaca AI mengecek jenis dokumen, masa berlaku, dan stempel." },
-  how4: { en: "Book an arrival time and show your QR ticket at the counter.", id: "Pesan jam datang dan tunjukkan tiket QR di loket." },
-  privacyTitle: { en: "What we keep", id: "Apa yang kami simpan" },
-  privacyBody: {
-    en: "Photos stay in your browser and disappear when you close the page. The AI reader gets a smaller copy to check and keeps nothing. A booking is only a random code and a time. No name, no NIK.",
-    id: "Foto tetap di browser dan hilang saat halaman ditutup. Pembaca AI menerima salinan kecil untuk dicek dan tidak menyimpannya. Booking hanya berisi kode acak dan jam. Tanpa nama, tanpa NIK.",
-  },
   officerNote: {
     en: "The officer still checks your originals and makes the final decision.",
     id: "Petugas tetap memeriksa dokumen asli dan memutuskan hasil akhirnya.",
@@ -38,6 +28,10 @@ const STRINGS = {
   takePhoto: { en: "Take photo", id: "Ambil foto" },
   retake: { en: "Retake", id: "Foto ulang" },
   replace: { en: "Replace", id: "Ganti" },
+  checkedBefore: {
+    en: "Checked earlier. Photos are not saved, so photograph it again before booking.",
+    id: "Pernah dicek. Foto tidak disimpan, jadi foto ulang sebelum booking.",
+  },
   st_empty: { en: "Not photographed yet", id: "Belum difoto" },
   st_checking: { en: "Checking…", id: "Sedang dicek…" },
   st_ready: { en: "Checked and ready", id: "Sudah dicek, siap" },

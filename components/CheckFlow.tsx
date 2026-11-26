@@ -25,7 +25,7 @@ import {
 import { DOC_TYPE_LABEL, PLACE_LABEL, getService, type DocType, type Requirement } from "@/lib/services";
 import { useLang, type StringKey } from "@/lib/i18n";
 import { useChecks, isPassing, type ItemState } from "@/lib/check-store";
-import { useVault } from "@/lib/vault";
+import { useVault, isVaultPassing } from "@/lib/vault";
 import { checkQuality, loadImage, SHARPNESS_MIN, type QualityResult } from "@/lib/quality";
 import { readDocument, warmReader } from "@/lib/ocr";
 import { TopBar, Stamp, PRIMARY, HERO, CARD } from "@/components/ui";
@@ -74,16 +74,8 @@ export function CheckFlow({ serviceId }: { serviceId: string }) {
 
   const stateOf = useCallback((r: Requirement) => items[`${service.id}/${r.id}`], [items, service.id]);
   const vaultEntry = vault[service.id];
-  const isDocDone = useCallback(
-    (r: Requirement) => {
-      const live = stateOf(r);
-      if (live) return isPassing(live);
-      const saved = vaultEntry?.docs[r.id];
-      return saved?.status === "ready" || saved?.status === "manual";
-    },
-    [stateOf, vaultEntry],
-  );
-  const readyCount = service.requirements.filter((r) => isDocDone(r)).length;
+  // Only photos still in memory count: booking needs them, and a reload clears them.
+  const readyCount = service.requirements.filter((r) => isPassing(stateOf(r))).length;
   const total = service.requirements.length;
   const allReady = readyCount === total;
 
@@ -179,7 +171,7 @@ export function CheckFlow({ serviceId }: { serviceId: string }) {
           {/* Segmented progress bar: one crisp slot per required document */}
           <div className="mt-3.5 flex gap-1.5" aria-hidden>
             {service.requirements.map((r) => {
-              const st = stateOf(r)?.status ?? vaultEntry?.docs[r.id]?.status;
+              const st = stateOf(r)?.status;
               const barColor =
                 st === "ready"
                   ? "bg-[#4ade80]"
@@ -280,7 +272,8 @@ export function CheckFlow({ serviceId }: { serviceId: string }) {
                   {service.requirements.map((r, idx) => {
                     const st = stateOf(r);
                     const savedMeta = vaultEntry?.docs[r.id];
-                    const status: Status = st?.status ?? savedMeta?.status ?? "empty";
+                    const status: Status = st?.status ?? "empty";
+                    const checkedBefore = !st && isVaultPassing(savedMeta);
                     const s = STATUS_STYLE[status];
                     const failing = ["retake", "mismatch", "expired", "nostamp"].includes(status);
                     const passing = status === "ready" || status === "manual";
@@ -327,6 +320,9 @@ export function CheckFlow({ serviceId }: { serviceId: string }) {
                               {pick(r.name)}
                             </h3>
                             <p className="mt-0.5 text-[0.81rem] leading-snug text-ink-soft">{pick(r.hint)}</p>
+                            {checkedBefore && (
+                              <p className="mt-1.5 text-[0.76rem] font-semibold leading-snug text-[#6b533b]">{t("checkedBefore")}</p>
+                            )}
 
                             {/* Contextual inline citizen tool shortcuts */}
                             {r.type === "surat_pengantar_rt_rw" && (
