@@ -11,6 +11,7 @@ import { useLang } from "@/lib/i18n";
 import { useChecks, isPassing, saveTicket, type SavedTicket } from "@/lib/check-store";
 import { TopBar, PrimaryButton, PRIMARY, HERO } from "@/components/ui";
 import { useConfig } from "@/components/useConfig";
+import { PrototypeNote } from "@/components/PrototypeNote";
 
 type Slot = { start: string; booked: number; capacity: number };
 type Day = { date: string; slots: Slot[] };
@@ -128,6 +129,7 @@ export function BookFlow({ serviceId }: { serviceId: string }) {
       </div>
 
       <main className="flex flex-1 flex-col px-4 pb-28">
+        <PrototypeNote className="mt-4" />
         <h2 className="mb-2.5 ml-1 mt-6 text-[1.02rem] font-bold tracking-[-0.015em] text-ink">{t("chooseDay")}</h2>
         {!days ? (
           <>

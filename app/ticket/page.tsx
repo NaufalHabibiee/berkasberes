@@ -8,6 +8,7 @@ import { ArrowRight, CalendarPlus, Check, Eye, MapPin, Trash2, X } from "lucide-
 import { OFFICE } from "@/lib/services";
 import { useServiceLookup } from "@/components/Requirements";
 import { useLang } from "@/lib/i18n";
+import { PrototypeNote } from "@/components/PrototypeNote";
 import { parseTicket, deleteTicket } from "@/lib/check-store";
 import { useDialogBehavior, useHydrated, useLocalStorage, useOrigin, useSearchFlag, writeLocal } from "@/lib/browser";
 import { TopBar, Stamp, PRIMARY, HERO, BottomNav, CARD } from "@/components/ui";
@@ -159,6 +160,7 @@ export default function TicketPage() {
       </div>
 
       <main className="flex flex-1 flex-col px-4 pb-8 pt-4">
+        <PrototypeNote className="mb-3" />
         <article className="relative overflow-hidden rounded-[26px] bg-white shadow-[0_14px_34px_-16px_rgba(24,18,12,0.22)] ring-1 ring-ink/[0.06]">
           {/* Espresso boarding-pass header with subtle brand accent stripe */}
           {service && (

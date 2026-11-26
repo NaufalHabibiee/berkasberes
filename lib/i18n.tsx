@@ -13,6 +13,10 @@ const STRINGS = {
   pickSituation: { en: "What do you need today?", id: "Mau urus apa hari ini?" },
   docsCount: { en: "{n} documents", id: "{n} dokumen" },
   aboutMinutes: { en: "about {n} min", id: "sekitar {n} menit" },
+  prototypeNote: {
+    en: "Official use at kelurahan offices will come in a later stage of development. This is a trial: no office accepts this booking or ticket yet.",
+    id: "Pemakaian resmi di kantor kelurahan akan ada di pengembangan selanjutnya. Saat ini masih uji coba: belum ada kantor yang menerima booking atau tiket ini.",
+  },
   officerNote: {
     en: "The officer still checks your originals and makes the final decision.",
     id: "Petugas tetap memeriksa dokumen asli dan memutuskan hasil akhirnya.",
