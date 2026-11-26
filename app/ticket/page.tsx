@@ -5,7 +5,8 @@ import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import QRCode from "qrcode";
 import { ArrowRight, CalendarPlus, Check, Eye, MapPin, Trash2, X } from "lucide-react";
-import { getService, OFFICE } from "@/lib/services";
+import { OFFICE } from "@/lib/services";
+import { useServiceLookup } from "@/components/Requirements";
 import { useLang } from "@/lib/i18n";
 import { parseTicket, deleteTicket } from "@/lib/check-store";
 import { useDialogBehavior, useHydrated, useLocalStorage, useOrigin, useSearchFlag, writeLocal } from "@/lib/browser";
@@ -21,6 +22,7 @@ function escapeIcs(s: string): string {
 
 export default function TicketPage() {
   const { t, pick, lang } = useLang();
+  const getService = useServiceLookup();
   const hydrated = useHydrated();
   const raw = useLocalStorage("bb-ticket");
   const ticket = useMemo(() => parseTicket(raw), [raw]);

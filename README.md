@@ -20,7 +20,7 @@ A resident opens the app from an office QR poster or a WhatsApp link (no install
 | On-device cut-off edge check and lighting check | `lib/quality.ts` | Working (heuristic), tested with synthetic photos |
 | On-device document reader: document type, issue date and "valid until" read with Tesseract (Indonesian model, served from `/ocr`), a letter older than its limit (RT letter: 6 months) is flagged | `lib/ocr.ts`, `lib/docread.ts`, `components/CheckFlow.tsx` | Working. Photos never leave the phone. Accuracy on **synthetic** documents in `scripts/ocr-eval/RESULTS.md`; **not yet tested on real phone photos**. Stamps are not read (officer checks) |
 | "Not checked automatically" label when the reader cannot recognise the page or read a required date | `lib/docread.ts`, `components/CheckFlow.tsx` | Working |
-| Slot booking, capacity 4 per slot | `app/api/slots`, `app/api/book`, `lib/store.ts` | Working in demo mode (in-memory). Supabase mode code complete, **not tested against a real project yet** |
+| Slot booking, capacity 4 per slot | `app/api/slots`, `app/api/book`, `lib/store.ts` | Working in demo mode (in-memory). Supabase when configured, capacity enforced by a database trigger; in-memory demo mode otherwise |
 | Signed QR ticket (HMAC-SHA256), random code, no name or NIK | `lib/ticket.ts`, `app/ticket/page.tsx` | Working. Tampered tickets are rejected |
 | Officer scan page: camera QR scan (jsQR) or paste link, signature check, items to check by hand, accept/return | `app/staff/page.tsx` | Signature check and result screen working. Live camera scanning **not tested on a phone yet** |
 | Printable office QR poster | `app/poster/page.tsx` | Working |
@@ -31,7 +31,7 @@ A resident opens the app from an office QR poster or a WhatsApp link (no install
 - Document photos are read on the phone (Tesseract in WebAssembly). Nothing is uploaded: there is no upload route, and the reader files are served from our own origin, so no third party sees a photo. Only the chat assistant can optionally send your typed text to Gemini when `GEMINI_API_KEY` is set (it is off by default).
 - A booking row holds a random code, service, office, and slot time. No name, no NIK, no photo.
 - Location for the nearest-office search is rounded to 3 decimals (~100 m) in the browser, sent to our server and on to Photon, and never stored.
-- The only thing saved on the phone is the ticket (code + signed token), so it opens offline.
+- Saved on the phone only: the ticket (code + signed token), checklist statuses with the dates read from letters, route and packing ticks, and display settings. No photos, names or ID numbers.
 - Use synthetic documents for testing and demos, never real KK or KTP.
 
 ## Run locally
@@ -54,7 +54,7 @@ Camera access on a phone needs HTTPS (deploy to Vercel, or use a tunnel). `local
 |---|---|
 | `TICKET_SECRET` | HMAC key for QR tickets. Required in production |
 | `GEMINI_API_KEY`, `GEMINI_MODEL` | Optional, chat assistant only (text). Not used for document photos |
-| `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | Bookings in Supabase. Run `supabase/schema.sql` first. Server-only key, never expose it to the browser |
+| `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | Bookings and requirement lists in Supabase. Run `supabase/schema.sql`, then `supabase/seed.sql`. Server-only key, never expose it to the browser |
 
 ## Stack
 

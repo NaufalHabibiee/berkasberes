@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import jsQR from "jsqr";
 import { Camera, CameraOff, Check, Eye, Loader2, ShieldAlert, ShieldCheck, CalendarX2 } from "lucide-react";
-import { getService } from "@/lib/services";
+import { useServiceLookup } from "@/components/Requirements";
 import { useLang } from "@/lib/i18n";
 import { TopBar, PRIMARY, HERO, CARD } from "@/components/ui";
 
@@ -21,6 +21,7 @@ function extractToken(text: string): string {
 
 export default function StaffPage() {
   const { t, pick, lang } = useLang();
+  const getService = useServiceLookup();
   const videoRef = useRef<HTMLVideoElement>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const rafRef = useRef<number>(0);

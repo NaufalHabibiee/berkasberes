@@ -6,6 +6,7 @@
 // No name, no NIK, no photo.
 
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
+import { parseRequirements, type RequirementLists } from "./requirements";
 
 export const SLOT_CAPACITY = 4;
 const SLOT_TIMES = ["08:00", "08:30", "09:00", "09:30", "10:00", "10:30", "11:00", "13:00", "13:30", "14:00"];
@@ -106,4 +107,22 @@ export async function createBooking(b: { code: string; service: string; office: 
     mem.set(b.code, b);
   }
   return { ok: true as const };
+}
+
+// Lists confirmed or entered for this office. Empty in demo mode or when the
+// database cannot be reached: the app then uses the sample lists in the code.
+export async function listRequirements(office: string): Promise<RequirementLists> {
+  const sb = supabase();
+  if (!sb) return {};
+  const { data, error } = await sb.from("requirement_lists").select("service_id, requirements").eq("office_id", office);
+  if (error) {
+    console.error("requirement_lists:", error.message);
+    return {};
+  }
+  const lists: RequirementLists = {};
+  for (const row of data ?? []) {
+    const parsed = parseRequirements(row.requirements);
+    if (parsed) lists[row.service_id as string] = parsed;
+  }
+  return lists;
 }

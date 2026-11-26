@@ -5,7 +5,8 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Loader2, MapPin } from "lucide-react";
-import { getService, OFFICE } from "@/lib/services";
+import { OFFICE } from "@/lib/services";
+import { useServiceLookup } from "@/components/Requirements";
 import { useLang } from "@/lib/i18n";
 import { useChecks, isPassing, saveTicket, type SavedTicket } from "@/lib/check-store";
 import { TopBar, PrimaryButton, PRIMARY, HERO } from "@/components/ui";
@@ -15,6 +16,7 @@ type Slot = { start: string; booked: number; capacity: number };
 type Day = { date: string; slots: Slot[] };
 
 export function BookFlow({ serviceId }: { serviceId: string }) {
+  const getService = useServiceLookup();
   const service = getService(serviceId)!;
   const { t, pick, lang } = useLang();
   const { items, clearService } = useChecks();

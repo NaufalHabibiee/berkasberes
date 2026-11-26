@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
-import { getService, OFFICE } from "@/lib/services";
-import { createBooking, isValidSlot } from "@/lib/store";
+import { OFFICE } from "@/lib/services";
+import { withLists } from "@/lib/requirements";
+import { createBooking, isValidSlot, listRequirements } from "@/lib/store";
 import { newCode, secretReady, signTicket, type ItemStatus, type TicketPayload } from "@/lib/ticket";
 
 export async function POST(req: Request) {
@@ -10,7 +11,7 @@ export async function POST(req: Request) {
   const body = (await req.json().catch(() => null)) as
     | { service?: string; slot?: string; items?: Record<string, string> }
     | null;
-  const service = body?.service ? getService(body.service) : undefined;
+  const service = body?.service ? withLists(body.service, await listRequirements(OFFICE.id)) : undefined;
   if (!service || !body?.slot || !body.items) {
     return NextResponse.json({ error: "bad_request" }, { status: 400 });
   }

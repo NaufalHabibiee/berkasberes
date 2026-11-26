@@ -22,8 +22,9 @@ import {
   ClipboardCheck,
   Route,
 } from "lucide-react";
-import { DOC_TYPE_LABEL, PLACE_LABEL, getService, type DocType, type Requirement } from "@/lib/services";
+import { DOC_TYPE_LABEL, PLACE_LABEL, type DocType, type Requirement } from "@/lib/services";
 import { useLang, type StringKey } from "@/lib/i18n";
+import { useServiceLookup } from "@/components/Requirements";
 import { useChecks, isPassing, type ItemState } from "@/lib/check-store";
 import { useVault, isVaultPassing } from "@/lib/vault";
 import { checkQuality, loadImage, SHARPNESS_MIN, type QualityResult } from "@/lib/quality";
@@ -50,6 +51,7 @@ const STATUS_STYLE: Record<Status, { pill: string; key: StringKey }> = {
 };
 
 export function CheckFlow({ serviceId }: { serviceId: string }) {
+  const getService = useServiceLookup();
   const service = getService(serviceId)!;
   const { t, pick, lang } = useLang();
   const { items, setItem } = useChecks();
