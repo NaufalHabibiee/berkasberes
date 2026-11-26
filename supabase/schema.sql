@@ -51,5 +51,11 @@ alter table public.requirement_lists enable row level security;
 alter table public.bookings enable row level security;
 -- No policies on purpose: anon and authenticated roles get no access.
 
+-- New tables are not exposed to the Data API automatically, so grant the server
+-- role exactly what the app needs.
+grant usage on schema public to service_role;
+grant select on public.offices, public.requirement_lists to service_role;
+grant select, insert on public.bookings to service_role;
+
 insert into public.offices (id, name) values ('kel-demo', 'Kelurahan office (pilot)')
 on conflict (id) do nothing;
