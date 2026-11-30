@@ -17,12 +17,13 @@ import {
   Image as ImageIcon,
   Printer,
   FolderOpen,
+  Ticket,
 } from "lucide-react";
-import { SERVICES, CATEGORY_LABEL, type Category, type PlaceKind } from "@/lib/services";
+import { SERVICES, CATEGORY_LABEL, OFFICE, type Category, type PlaceKind } from "@/lib/services";
 import { useLang, type StringKey } from "@/lib/i18n";
-import { useChecks, isPassing } from "@/lib/check-store";
+import { useChecks, isPassing, parseTicket } from "@/lib/check-store";
 import { useVault, isVaultPassing, getExpiringAlerts } from "@/lib/vault";
-import { useHydrated } from "@/lib/browser";
+import { useHydrated, useLocalStorage } from "@/lib/browser";
 import { useEasyMode } from "@/lib/prefs";
 import { TopBar, BottomNav, HERO, ServiceIcon } from "@/components/ui";
 import { CategoryIcon } from "@/components/icons";
@@ -82,6 +83,24 @@ export default function Home() {
     return { s, done };
   };
   const resume = SERVICES.map((s) => progress(s.id)).find((p) => p.done > 0 && p.done < p.s.requirements.length);
+
+  // Saved arrival ticket, shown on home so it is seen before the visit day.
+  // Stays until the resident removes it on the ticket page.
+  const rawTicket = useLocalStorage("bb-ticket");
+  const savedTicket = useMemo(() => parseTicket(rawTicket), [rawTicket]);
+  const ticketSvc = savedTicket ? SERVICES.find((s) => s.id === savedTicket.payload.s) : undefined;
+  const ticketStart = savedTicket ? new Date(savedTicket.payload.t) : null;
+  const showTicket = Boolean(savedTicket && ticketSvc && ticketStart);
+  const ticketWhen = ticketStart
+    ? ticketStart.toLocaleString(lang === "id" ? "id-ID" : "en-GB", {
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        timeZone: "Asia/Jakarta",
+      })
+    : "";
   const expiringCount = useMemo(() => getExpiringAlerts(vault).length, [vault]);
 
   const popular = useMemo(
@@ -180,6 +199,30 @@ export default function Home() {
 
       {/* Warm Stone Canvas (#f7f6f4) with Tactile White Cards */}
       <main className="flex flex-1 flex-col px-5 pb-4 pt-5">
+        {/* Active arrival ticket (home only, not in the bottom nav) */}
+        {!searching && hydrated && showTicket && ticketSvc && (
+          <Link
+            href="/ticket"
+            aria-label={`${t("activeTicket")}: ${pick(ticketSvc.output)}`}
+            className="mb-5 flex items-center gap-3.5 rounded-[20px] bg-white p-3.5 text-ink shadow-[0_10px_26px_-14px_rgba(24,18,12,0.25)] ring-1 ring-ink/[0.06] transition-transform active:scale-[0.99]"
+          >
+            <span className="grid size-11 shrink-0 place-items-center rounded-[13px] bg-ink text-white">
+              <Ticket size={20} aria-hidden />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[0.74rem] font-semibold text-ink-soft">
+                {t("activeTicket")} · <span className="tabular">{savedTicket?.code}</span>
+              </span>
+              <span className="block truncate text-[0.95rem] font-bold text-ink">{pick(ticketSvc.output)}</span>
+              <span className="mt-0.5 block truncate text-[0.78rem] text-ink-soft">
+                {ticketWhen} · {pick(OFFICE.name)}
+              </span>
+              <span className="mt-1 block text-[0.72rem] font-semibold text-brand-deep">{t("tapToShowQr")}</span>
+            </span>
+            <ChevronRight size={18} className="shrink-0 text-ink-soft" aria-hidden />
+          </Link>
+        )}
+
         {/* Active Progress Spotlight */}
         {!searching && resume && (
           <Link

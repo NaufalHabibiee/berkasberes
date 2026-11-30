@@ -27,6 +27,8 @@ const STRINGS = {
   },
   forStaff: { en: "Kelurahan staff: scan tickets", id: "Petugas kelurahan: pindai tiket" },
   myTicket: { en: "My ticket", id: "Tiket saya" },
+  activeTicket: { en: "Active ticket", id: "Tiket aktif" },
+  tapToShowQr: { en: "Tap to show your QR", id: "Ketuk untuk tampilkan QR" },
   back: { en: "Back", id: "Kembali" },
   readyOf: { en: "{a} of {b} ready", id: "{a} dari {b} siap" },
   takePhoto: { en: "Take photo", id: "Ambil foto" },
