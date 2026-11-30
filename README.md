@@ -73,4 +73,5 @@ Next.js 16 (App Router), React 19, Tailwind CSS 4, Supabase, Gemini API, Leaflet
 - Libraries listed in `package.json`, Plus Jakarta Sans (Google Fonts, OFL), Lucide icons (ISC).
 - Map data © OpenStreetMap contributors (ODbL), searched through Photon by Komoot (fair use); map tiles from tile.openstreetmap.org (OSM tile usage policy: fine for a prototype; switch to a hosted tile provider with a key before real traffic).
 - Tesseract.js (Apache-2.0) and the `tessdata_fast` Indonesian model (Apache-2.0) read documents on the phone. Gemini API (Google) is optional and only used for chat text.
+- **AI illustration:** the mascot artwork (Mas Beres) was generated with Gemini (Google).
 - **AI coding assistance:** this prototype was scaffolded and written with Claude Code (Anthropic) as a coding assistant, directed and reviewed by the team. The team is responsible for understanding, testing, and correcting the code (STACK 2026 handbook, Technology and AI Usage, rule 4).
